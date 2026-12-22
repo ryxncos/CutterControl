@@ -9,7 +9,7 @@
     <RootNamespace>ControleCortadores</RootNamespace>
     <AssemblyName>ControleCortadores</AssemblyName>
     <Version>1.0.0</Version>
-    <ApplicationIcon>icone.ico</ApplicationIcon>
+    <ApplicationIcon>iconApp.ico</ApplicationIcon>
     <ApplicationDefaultFont>Segoe UI, 9.75pt</ApplicationDefaultFont>
     <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
     <SatelliteResourceLanguages>pt-BR</SatelliteResourceLanguages>
