@@ -8,7 +8,11 @@ namespace ControleCortadores.Telas;
 /// <summary>Cores, fontes e pequenos construtores usados por todas as telas.</summary>
 public static class Ui
 {
-    public static readonly Color Destaque = Color.FromArgb(14, 90, 99);
+    public static readonly Color Destaque = Color.FromArgb(17, 22, 172);
+    /// <summary>Botão primário sob o mouse.</summary>
+    public static readonly Color DestaqueEscuro = Color.FromArgb(13, 17, 138);
+    /// <summary>Aba aberta no cabeçalho.</summary>
+    public static readonly Color DestaqueAtivo = Color.FromArgb(9, 12, 104);
     public static readonly Color DestaqueClaro = Color.FromArgb(222, 236, 238);
     public static readonly Color Fundo = Color.FromArgb(241, 244, 245);
     public static readonly Color Superficie = Color.White;
@@ -61,7 +65,7 @@ public static class Ui
             Anchor = AnchorStyles.None
         };
         b.FlatAppearance.BorderColor = primario ? Destaque : Linha;
-        b.FlatAppearance.MouseOverBackColor = primario ? Color.FromArgb(10, 72, 80) : Fundo;
+        b.FlatAppearance.MouseOverBackColor = primario ? DestaqueEscuro : Fundo;
         b.Click += (_, _) => aoClicar();
         return b;
     }

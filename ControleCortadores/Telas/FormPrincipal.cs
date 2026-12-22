@@ -90,8 +90,8 @@ public sealed class FormPrincipal : Form
         pagina.BringToFront();
         _manutencoes.Visible = pagina == _manutencoes;
         _cortadores.Visible = pagina == _cortadores;
-        _abaManutencoes.BackColor = pagina == _manutencoes ? Color.FromArgb(7, 54, 60) : Ui.Destaque;
-        _abaCortadores.BackColor = pagina == _cortadores ? Color.FromArgb(7, 54, 60) : Ui.Destaque;
+        _abaManutencoes.BackColor = pagina == _manutencoes ? Ui.DestaqueAtivo : Ui.Destaque;
+        _abaCortadores.BackColor = pagina == _cortadores ? Ui.DestaqueAtivo : Ui.Destaque;
     }
 
     private void AoAlterar()
